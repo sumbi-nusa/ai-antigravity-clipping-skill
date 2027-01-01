@@ -1,0 +1,289 @@
+{
+ "judul": "Gurita Punya Tiga Jantung dan Darah Biru",
+ "hook": "TIGA JANTUNG, DARAH BIRU",
+ "gaya": "diorama",
+ "watermark": "@PixelLuxe-969",
+ "musik": true,
+ "tahap": [
+  {
+   "nama": "FAKTA",
+   "aksen": "pink"
+  },
+  {
+   "nama": "INSANG",
+   "aksen": "biru"
+  },
+  {
+   "nama": "TEMBAGA",
+   "aksen": "oranye"
+  },
+  {
+   "nama": "BANDING",
+   "aksen": "merah"
+  },
+  {
+   "nama": "ENDING",
+   "aksen": "ungu"
+  }
+ ],
+ "adegan": [
+  {
+   "narasi": "Gurita punya tiga jantung. Dan darahnya biru. Bukan dongeng, ini anatomi aslinya.",
+   "caption": "Gurita punya tiga jantung. Dan darahnya biru. Bukan dongeng, ini anatomi aslinya.",
+   "audio": "assets/fakta-001/adegan-01.mp3.b64",
+   "tahap": 0,
+   "label": "TIGA JANTUNG?!",
+   "visual": {
+    "judul": "gurita",
+    "baris": [
+     "3 jantung",
+     "darah biru",
+     "anatomi asli"
+    ]
+   },
+   "objek": [
+    {
+     "tipe": "kubus",
+     "label": "GURITA"
+    },
+    {
+     "tipe": "panel",
+     "label": "3 JANTUNG"
+    },
+    {
+     "tipe": "kartu",
+     "label": "DARAH BIRU"
+    }
+   ]
+  },
+  {
+   "narasi": "Dua jantung kecil tugasnya khusus memompa darah melewati insang.",
+   "caption": "Dua jantung kecil tugasnya khusus memompa darah melewati insang.",
+   "audio": "assets/fakta-001/adegan-02.mp3.b64",
+   "tahap": 0,
+   "label": "2 JANTUNG BUAT INSANG",
+   "visual": {
+    "judul": "jantung insang",
+    "baris": [
+     "2 jantung kecil",
+     "pompa darah",
+     "lewat insang"
+    ]
+   },
+   "objek": [
+    {
+     "tipe": "panel",
+     "label": "INSANG"
+    },
+    {
+     "tipe": "kubus",
+     "label": "POMPA"
+    },
+    {
+     "tipe": "daftar",
+     "label": "2 JANTUNG"
+    }
+   ]
+  },
+  {
+   "narasi": "Di insang, darah mengambil oksigen dari air laut.",
+   "caption": "Di insang, darah mengambil oksigen dari air laut.",
+   "audio": "assets/fakta-001/adegan-03.mp3.b64",
+   "tahap": 1,
+   "label": "AMBIL OKSIGEN",
+   "visual": {
+    "judul": "insang",
+    "baris": [
+     "darah masuk",
+     "ambil oksigen",
+     "air laut"
+    ]
+   },
+   "objek": [
+    {
+     "tipe": "panel",
+     "label": "O2"
+    },
+    {
+     "tipe": "folder",
+     "label": "AIR LAUT"
+    }
+   ]
+  },
+  {
+   "narasi": "Jantung ketiga yang paling besar lalu memompa darah kaya oksigen ke seluruh tubuh.",
+   "caption": "Jantung ketiga yang paling besar lalu memompa darah kaya oksigen ke seluruh tubuh.",
+   "audio": "assets/fakta-001/adegan-04.mp3.b64",
+   "tahap": 1,
+   "label": "1 JANTUNG BUAT BADAN",
+   "visual": {
+    "judul": "jantung utama",
+    "baris": [
+     "paling besar",
+     "darah kaya oksigen",
+     "ke seluruh tubuh"
+    ]
+   },
+   "objek": [
+    {
+     "tipe": "kubus",
+     "label": "JANTUNG 3"
+    },
+    {
+     "tipe": "panel",
+     "label": "SELURUH TUBUH"
+    }
+   ]
+  },
+  {
+   "narasi": "Kenapa harus tiga? Karena darah gurita memakai hemosianin, protein berbasis tembaga.",
+   "caption": "Kenapa harus tiga? Karena darah gurita memakai hemosianin, protein berbasis tembaga.",
+   "audio": "assets/fakta-001/adegan-05.mp3.b64",
+   "tahap": 2,
+   "label": "DARAH TEMBAGA",
+   "visual": {
+    "judul": "hemosianin",
+    "baris": [
+     "protein pembawa oksigen",
+     "berbasis tembaga",
+     "bukan besi"
+    ]
+   },
+   "objek": [
+    {
+     "tipe": "kartu",
+     "label": "HEMOSIANIN"
+    },
+    {
+     "tipe": "panel",
+     "label": "TEMBAGA"
+    }
+   ]
+  },
+  {
+   "narasi": "Saat hemosianin mengikat oksigen, warnanya berubah jadi biru.",
+   "caption": "Saat hemosianin mengikat oksigen, warnanya berubah jadi biru.",
+   "audio": "assets/fakta-001/adegan-06.mp3.b64",
+   "tahap": 2,
+   "label": "JADI BIRU",
+   "visual": {
+    "judul": "reaksi",
+    "baris": [
+     "hemosianin + oksigen",
+     "warna berubah",
+     "jadi biru"
+    ]
+   },
+   "objek": [
+    {
+     "tipe": "panel",
+     "label": "BIRU"
+    },
+    {
+     "tipe": "kubus",
+     "label": "O2"
+    }
+   ]
+  },
+  {
+   "narasi": "Bandingkan dengan kita: darah manusia merah karena hemoglobin berbasis besi.",
+   "caption": "Bandingkan dengan kita: darah manusia merah karena hemoglobin berbasis besi.",
+   "audio": "assets/fakta-001/adegan-07.mp3.b64",
+   "tahap": 3,
+   "label": "KITA: BESI = MERAH",
+   "visual": {
+    "judul": "manusia",
+    "baris": [
+     "hemoglobin",
+     "berbasis besi",
+     "darah merah"
+    ]
+   },
+   "objek": [
+    {
+     "tipe": "kartu",
+     "label": "HEMOGLOBIN"
+    },
+    {
+     "tipe": "panel",
+     "label": "MERAH"
+    }
+   ]
+  },
+  {
+   "narasi": "Hemosianin kurang efisien mengangkut oksigen, jadi gurita butuh tekanan pompa ekstra.",
+   "caption": "Hemosianin kurang efisien mengangkut oksigen, jadi gurita butuh tekanan pompa ekstra.",
+   "audio": "assets/fakta-001/adegan-08.mp3.b64",
+   "tahap": 3,
+   "label": "BUTUH POMPA EKSTRA",
+   "visual": {
+    "judul": "efisiensi",
+    "baris": [
+     "angkut oksigen",
+     "kurang efisien",
+     "tekanan ekstra"
+    ]
+   },
+   "objek": [
+    {
+     "tipe": "panel",
+     "label": "TEKANAN"
+    },
+    {
+     "tipe": "daftar",
+     "label": "POMPA EKSTRA"
+    }
+   ]
+  },
+  {
+   "narasi": "Makanya dua jantung mengurus insang, satu jantung mengurus badan. Pembagian kerja yang rapi.",
+   "caption": "Makanya dua jantung mengurus insang, satu jantung mengurus badan. Pembagian kerja yang rapi.",
+   "audio": "assets/fakta-001/adegan-09.mp3.b64",
+   "tahap": 4,
+   "label": "PEMBAGIAN KERJA RAPI",
+   "visual": {
+    "judul": "sistem",
+    "baris": [
+     "2 jantung: insang",
+     "1 jantung: badan",
+     "kerja rapi"
+    ]
+   },
+   "objek": [
+    {
+     "tipe": "daftar",
+     "label": "2 + 1"
+    },
+    {
+     "tipe": "panel",
+     "label": "RAPI"
+    }
+   ]
+  },
+  {
+   "narasi": "Kalau kamu punya tiga jantung, satu buat apa? Tulis di komentar.",
+   "caption": "Kalau kamu punya tiga jantung, satu buat apa? Tulis di komentar.",
+   "audio": "assets/fakta-001/adegan-10.mp3.b64",
+   "tahap": 4,
+   "label": "JANTUNG KETIGA BUAT APA?",
+   "visual": {
+    "judul": "komentar",
+    "baris": [
+     "jantung ketiga",
+     "buat apa?",
+     "tulis di komentar"
+    ]
+   },
+   "objek": [
+    {
+     "tipe": "kubus",
+     "label": "KAMU"
+    },
+    {
+     "tipe": "panel",
+     "label": "KOMENTAR"
+    }
+   ]
+  }
+ ]
+}
