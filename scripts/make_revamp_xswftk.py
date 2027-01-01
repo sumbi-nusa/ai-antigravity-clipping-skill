@@ -1,3 +1,23 @@
+# Fakta Aneh 001 diorama render (Jisoo renderer) + original revamp below.
+import subprocess,sys,json,pathlib,base64
+def diorama_main():
+    subprocess.run([sys.executable,"-m","pip","install","-q","edge-tts","pillow"],check=True)
+    job=json.loads(pathlib.Path("jobs/fakta-001.json").read_text(encoding="utf-8"))
+    pathlib.Path("assets/fakta-001").mkdir(parents=True,exist_ok=True)
+    for i,s in enumerate(job["adegan"],1):
+        mp3=pathlib.Path(f"assets/fakta-001/adegan-{i:02d}.mp3")
+        subprocess.run([sys.executable,"-m","edge_tts","--voice","id-ID-GadisNeural","--text",s["narasi"],"--write-media",str(mp3)],check=True)
+        pathlib.Path(str(mp3)+".b64").write_text(base64.b64encode(mp3.read_bytes()).decode())
+    out=pathlib.Path("projects/najwaxswftk-revamp-b206/out/fakta-aneh-001-diorama.mp4")
+    out.parent.mkdir(parents=True,exist_ok=True)
+    subprocess.run([sys.executable,"renderer/render.py","jobs/fakta-001.json","-o",str(out)],check=True)
+    print("DIORAMA DONE",out,out.stat().st_size,flush=True)
+try:
+    diorama_main()
+except Exception as e:
+    print("DIORAMA FAILED:",repr(e),flush=True); raise
+
+# ---- original make_revamp_xswftk.py ----
 #!/usr/bin/env python3
 """REVAMP sample renderer, gaya Nuwa (ffmpeg + ASS + Pillow).
 
