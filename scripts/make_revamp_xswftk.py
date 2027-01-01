@@ -1,19 +1,3 @@
-# Fakta Aneh 001 stickman render + original revamp below.
-import subprocess,sys,json,pathlib
-def stickman_main():
-    subprocess.run([sys.executable,"-m","pip","install","-q","edge-tts","pillow"],check=True)
-    job=json.loads(pathlib.Path("jobs/fakta-001-stickman.json").read_text(encoding="utf-8"))
-    pathlib.Path("assets/fakta-001").mkdir(parents=True,exist_ok=True)
-    for i,s in enumerate(job["adegan"],1):
-        subprocess.run([sys.executable,"-m","edge_tts","--voice","id-ID-GadisNeural","--text",s["narasi"],"--write-media",s["audio"]],check=True)
-    out=pathlib.Path("projects/najwaxswftk-revamp-b206/out/fakta-aneh-001-stickman.mp4")
-    subprocess.run([sys.executable,"renderer/stickman_fakta.py","jobs/fakta-001-stickman.json",str(out)],check=True)
-try:
-    stickman_main()
-except Exception as e:
-    print("STICKMAN FAILED:",repr(e),flush=True); raise
-
-# ---- original make_revamp_xswftk.py ----
 #!/usr/bin/env python3
 """REVAMP sample renderer, gaya Nuwa (ffmpeg + ASS + Pillow).
 
